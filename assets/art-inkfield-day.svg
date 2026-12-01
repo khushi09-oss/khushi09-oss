@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" role="img" aria-label="A schema turning a document into checked fields">
+<style>
+text{font-family:'Cormorant Garamond',Georgia,serif;fill:#292b2a}
+.small{font-family:'DM Sans',Segoe UI,Arial,sans-serif;fill:#65615b;letter-spacing:2px}
+.ink{fill:none;stroke:#292b2a;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.sheet{fill:#f5f2eb;stroke:#292b2a;stroke-width:1.6;stroke-linejoin:round}
+.fill{fill:#eae6dd;stroke:#292b2a;stroke-width:1.6;stroke-linejoin:round}
+.soft{fill:#e9d8d9;stroke:#292b2a;stroke-width:1.6;stroke-linejoin:round}
+.rose{fill:#93485d}
+.rule{fill:none;stroke:#cec8bd;stroke-width:2;stroke-linecap:round}
+.dash{fill:none;stroke:#93485d;stroke-width:1.6;stroke-dasharray:3 6;animation:march 3s linear infinite}
+.bob{animation:bob 3s ease-in-out infinite}
+.reel{animation:spin 6s linear infinite;transform-box:fill-box;transform-origin:center}
+.eq{animation:eq 1.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}
+@keyframes march{to{stroke-dashoffset:-90}}
+@keyframes bob{50%{translate:0 -5px}}
+@keyframes spin{to{rotate:360deg}}
+@keyframes eq{from{scale:1 .3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="sheet" x="8" y="18" width="84" height="112" rx="4"/><path class="ink" d="M30 40q-10 0-10 10v14l-6 8 6 8v14q0 10 10 10M70 40q10 0 10 10v14l6 8-6 8v14q0 10-10 10"/><path class="rule" d="M36 56h28m-28 16h28m-28 16h18"/><path class="dash" d="M96 74h28"/><path class="ink" d="M118 68l8 6-8 6"/><rect class="fill" x="146" y="34" width="80" height="104" rx="4"/><rect class="sheet" x="134" y="20" width="80" height="104" rx="4"/><path class="soft" d="M144 52h60v14h-60z"/><path class="rule" d="M146 38h36m-36 44h56m-56 16h44"/><circle class="soft" cx="214" cy="124" r="16"/><path class="ink" d="M206 124l6 6 10-12"/>
+</svg>
