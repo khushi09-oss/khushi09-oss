@@ -26,8 +26,8 @@ I build AI products across models, backend systems and interfaces. Previously a 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-inkfield-night.svg">
-    <img src="assets/card-inkfield-day.svg" width="440" alt="Inkfield: A schema for each kind of document.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/art-inkfield-night.svg">
+    <img src="assets/art-inkfield-day.svg" width="200" alt="A schema turning a document into checked fields">
   </picture>
 </p>
 
@@ -57,8 +57,8 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-tiny-town-night.svg">
-    <img src="assets/card-tiny-town-day.svg" width="440" alt="Tiny Town: Thirty residents, one replayable day.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/art-tiny-town-night.svg">
+    <img src="assets/art-tiny-town-day.svg" width="200" alt="A small town with a car on its road">
   </picture>
 </p>
 
@@ -90,8 +90,8 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-github-mcp-night.svg">
-    <img src="assets/card-github-mcp-day.svg" width="440" alt="GitHub MCP: Every file from one commit.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/art-github-mcp-night.svg">
+    <img src="assets/art-github-mcp-day.svg" width="200" alt="Repository files linked to one commit">
   </picture>
 </p>
 
