@@ -24,13 +24,6 @@ I build AI products across models, backend systems and interfaces. Previously a 
 
 ### Inkfield
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/art-inkfield-night.svg">
-    <img src="assets/art-inkfield-day.svg" width="200" alt="A schema turning a document into checked fields">
-  </picture>
-</p>
-
 **Problem:** useful data is locked in invoices, receipts, forms and reports, and tools built for one document type don't carry over to the next.
 
 **What it does:** an early-stage, schema-driven extraction platform. Today its API can define, check and version schemas, and upload, list and delete documents.
@@ -54,13 +47,6 @@ flowchart LR
 [Code](https://github.com/khushi09-oss/inkfield) · [Setup](https://github.com/khushi09-oss/inkfield#quick-start) · [Tests](https://github.com/khushi09-oss/inkfield#tests-and-checks) · [Design decisions](https://github.com/khushi09-oss/inkfield/tree/main/docs/decisions)
 
 ### Tiny Town
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/art-tiny-town-night.svg">
-    <img src="assets/art-tiny-town-day.svg" width="200" alt="A small town with a car on its road">
-  </picture>
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/khushi09-oss/jev-town/main/assets/tiny-town.gif" width="260" alt="Residents going about their day in Tiny Town">
@@ -87,13 +73,6 @@ flowchart LR
 [Code](https://github.com/khushi09-oss/jev-town) · [Play it](https://khushi09-oss.github.io/jev-town/) · [Setup](https://github.com/khushi09-oss/jev-town#run-it-locally) · [Tests](https://github.com/khushi09-oss/jev-town#test-it)
 
 ### GitHub MCP
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/art-github-mcp-night.svg">
-    <img src="assets/art-github-mcp-day.svg" width="200" alt="Repository files linked to one commit">
-  </picture>
-</p>
 
 **Problem:** an AI assistant explaining a repository can mix files from different versions of the code.
 
