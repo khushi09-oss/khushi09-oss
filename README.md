@@ -97,6 +97,12 @@ flowchart LR
 
 ### Journal Corner
 
+<p align="center">
+  <img src="assets/screens/journal-corner-today.webp" width="180" alt="Journal Corner's Today screen in the pink notebook theme: the day's question, a handwritten entry and a Save button. Demo data.">
+  <img src="assets/screens/journal-corner-stars.webp" width="180" alt="Journal Corner's Stars screen: a December calendar drawn as a night sky, with a star for each day written. Demo data.">
+  <img src="assets/screens/journal-corner-garden.webp" width="180" alt="Journal Corner's Today screen in the green garden theme. Demo data.">
+</p>
+
 **Problem:** a journal you have to open, log into and fill with long entries is easy to stop using.
 
 **What it does:** a small daily journal you add to your phone's home screen. Each day it asks one question, and every day you write lights a star in that month's sky. It has nine themes, works offline and can send a daily reminder.
@@ -118,6 +124,12 @@ flowchart LR
 [Try it](https://journalcorner.me)
 
 ### hapaxy
+
+<p align="center">
+  <img src="assets/screens/hapaxy-question.webp" width="180" alt="hapaxy's question screen: Name an animal that would be terrible at keeping secrets, with the answer quokka typed in. Demo data.">
+  <img src="assets/screens/hapaxy-reveal.webp" width="180" alt="hapaxy's reveal screen: the answer Quokka marked Singular, plus 150 points, with a stamp. Demo data.">
+  <img src="assets/screens/hapaxy-stamp.webp" width="180" alt="hapaxy's stamp moment on a red burst: almost nobody would say quokka. Demo data.">
+</p>
 
 **Problem:** daily quiz games reward the obvious answer.
 
