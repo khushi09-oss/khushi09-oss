@@ -185,38 +185,21 @@ An ML study app with a concept map, lessons, quizzes and spaced reviews.
 
 **In the projects above**
 
-<img src="https://img.shields.io/badge/Python-93485d?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-93485d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/JavaScript-93485d?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/FastAPI-93485d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Pydantic-93485d?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic">
-<img src="https://img.shields.io/badge/SQLAlchemy-93485d?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
-<img src="https://img.shields.io/badge/PostgreSQL-93485d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MCP-93485d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP">
-<img src="https://img.shields.io/badge/React-93485d?style=flat-square&logo=react&logoColor=white" alt="React">
-<img src="https://img.shields.io/badge/Phaser-93485d?style=flat-square" alt="Phaser">
-<img src="https://img.shields.io/badge/Node.js-93485d?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Cloudflare%20Workers-93485d?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
-<img src="https://img.shields.io/badge/AWS%20Amplify-93485d?style=flat-square" alt="AWS Amplify">
-<img src="https://img.shields.io/badge/GitHub%20Actions-93485d?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<p>
+<img src="https://img.shields.io/badge/Python-93485d?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-93485d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-93485d?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/FastAPI-93485d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Pydantic-93485d?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> <img src="https://img.shields.io/badge/SQLAlchemy-93485d?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"> <img src="https://img.shields.io/badge/PostgreSQL-93485d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MCP-93485d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"> <img src="https://img.shields.io/badge/React-93485d?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Phaser-93485d?style=flat-square" alt="Phaser"> <img src="https://img.shields.io/badge/Node.js-93485d?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Cloudflare%20Workers-93485d?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/AWS%20Amplify-93485d?style=flat-square" alt="AWS Amplify"> <img src="https://img.shields.io/badge/GitHub%20Actions-93485d?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
 
 **Also**
 
-<img src="https://img.shields.io/badge/LangGraph-93485d?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph">
-<img src="https://img.shields.io/badge/LiteLLM-93485d?style=flat-square" alt="LiteLLM">
-<img src="https://img.shields.io/badge/pgvector-93485d?style=flat-square" alt="pgvector">
-<img src="https://img.shields.io/badge/Redis-93485d?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/Next.js-93485d?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-93485d?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-<img src="https://img.shields.io/badge/AWS-93485d?style=flat-square" alt="AWS">
-<img src="https://img.shields.io/badge/Docker-93485d?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Temporal-93485d?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
+<p>
+<img src="https://img.shields.io/badge/LangGraph-93485d?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/LiteLLM-93485d?style=flat-square" alt="LiteLLM"> <img src="https://img.shields.io/badge/pgvector-93485d?style=flat-square" alt="pgvector"> <img src="https://img.shields.io/badge/Redis-93485d?style=flat-square&logo=redis&logoColor=white" alt="Redis"> <img src="https://img.shields.io/badge/Next.js-93485d?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/Tailwind%20CSS-93485d?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/AWS-93485d?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/Docker-93485d?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Temporal-93485d?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
+</p>
 
 And the ML work around them: embeddings, hybrid retrieval, evaluation and guardrails.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-pink-night.svg">
-    <img src="profile-3d-contrib/profile-pink-day.svg" width="100%" alt="My GitHub contributions drawn as a 3D city of pink blocks, with totals by type and by language.">
+    <img src="profile-3d-contrib/profile-pink-day.svg" width="600" alt="My GitHub contributions drawn as a 3D city of pink blocks, with totals by type and by language.">
   </picture>
 </p>
