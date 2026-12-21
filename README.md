@@ -82,7 +82,7 @@ flowchart LR
 
 **Inkfield** · <sub>Open source · early</sub>
 
-A schema-driven platform for pulling data out of invoices, receipts, forms and reports. Its API can define, check and version schemas, and manage documents.
+Schema-driven data extraction for invoices, receipts, forms and reports. Today its API defines, checks and versions schemas.
 
 [Code](https://github.com/khushi09-oss/inkfield) · [Setup](https://github.com/khushi09-oss/inkfield#quick-start) · [Tests](https://github.com/khushi09-oss/inkfield#tests-and-checks) · [Decisions](https://github.com/khushi09-oss/inkfield/tree/main/docs/decisions)
 
@@ -111,7 +111,7 @@ flowchart LR
 
 **GitHub MCP** · <sub>Open source</sub>
 
-A local, read-only MCP server with fourteen tools for reading files, inspecting Python imports and dependencies, and drawing diagrams.
+A local, read-only MCP server with fourteen tools for reading a repository, mapping Python imports and drawing diagrams.
 
 [Code](https://github.com/khushi09-oss/github-mcp) · [Setup](https://github.com/khushi09-oss/github-mcp#install-from-this-checkout) · [Tests](https://github.com/khushi09-oss/github-mcp/tree/main/tests)
 
