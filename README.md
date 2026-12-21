@@ -21,9 +21,7 @@ I build AI products across models, backend systems and interfaces. Previously a 
 
 <a href="https://journalcorner.me"><img src="assets/cards/journal-corner.webp" width="100%" alt="Three Journal Corner screens: today's question in the pink notebook theme, a month of stars, and the green garden theme. Demo data."></a>
 
-### Journal Corner
-
-<sub>Live app</sub>
+**Journal Corner** · <sub>Live app</sub>
 
 A daily journal for your phone's home screen. One question a day, and every entry lights a star in that month's sky.
 
@@ -52,9 +50,7 @@ flowchart LR
 
 <a href="https://hapaxy.amplify.app"><img src="assets/cards/hapaxy.webp" width="100%" alt="Three hapaxy screens: a question with the answer quokka typed in, the reveal marking it Singular for 150 points, and the stamp moment. Demo data."></a>
 
-### hapaxy
-
-<sub>Live app</sub>
+**hapaxy** · <sub>Live app</sub>
 
 Ten quick questions a day, plus small communities that ask each other questions. The rarer your answer, the better the stamp.
 
@@ -84,9 +80,7 @@ flowchart LR
 
 <a href="https://github.com/khushi09-oss/inkfield"><img src="assets/cards/inkfield.webp" width="100%" alt="Inkfield turning a document page into checked fields."></a>
 
-### Inkfield
-
-<sub>Open source · early</sub>
+**Inkfield** · <sub>Open source · early</sub>
 
 A schema-driven platform for pulling data out of invoices, receipts, forms and reports. Its API can define, check and version schemas, and manage documents.
 
@@ -115,9 +109,7 @@ flowchart LR
 
 <a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/cards/github-mcp.webp" width="100%" alt="GitHub MCP: repository files read from one pinned commit."></a>
 
-### GitHub MCP
-
-<sub>Open source</sub>
+**GitHub MCP** · <sub>Open source</sub>
 
 A local, read-only MCP server with fourteen tools for reading files, inspecting Python imports and dependencies, and drawing diagrams.
 
@@ -147,9 +139,7 @@ flowchart LR
 
 <a href="https://khushi09-oss.github.io/jev-town/"><img src="https://raw.githubusercontent.com/khushi09-oss/jev-town/main/assets/tiny-town.gif" width="100%" alt="Residents going about their day in Tiny Town"></a>
 
-### Tiny Town
-
-<sub>Public demo</sub>
+**Tiny Town** · <sub>Public demo</sub>
 
 A pixel village where 30 residents eat, work, sleep, socialise or wander. You can follow one through the day.
 
@@ -174,9 +164,9 @@ flowchart LR
 </td>
 <td width="50%" valign="top">
 
-### GaliLearn
+<img src="assets/cards/galilearn.webp" width="100%" alt="GaliLearn's first lesson card: how many minutes a new 7 km ride will take, showing that a line through past trips is a model and the guess a prediction.">
 
-<sub>In development</sub>
+**GaliLearn** · <sub>In development</sub>
 
 An ML study app with a concept map, lessons, quizzes and spaced reviews.
 
