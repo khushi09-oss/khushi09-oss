@@ -95,10 +95,53 @@ flowchart LR
 
 [Code](https://github.com/khushi09-oss/github-mcp) · [Setup](https://github.com/khushi09-oss/github-mcp#install-from-this-checkout) · [Tests](https://github.com/khushi09-oss/github-mcp/tree/main/tests)
 
+### Journal Corner
+
+**Problem:** a journal you have to open, log into and fill with long entries is easy to stop using.
+
+**What it does:** a small daily journal you add to your phone's home screen. Each day it asks one question, and every day you write lights a star in that month's sky. It has nine themes, works offline and can send a daily reminder.
+
+<details>
+<summary>How it works and key decision</summary>
+
+```mermaid
+flowchart LR
+  A[Journal on the phone] -->|push address, time and time zone| B[Cloudflare Worker] --> C[D1]
+  B -->|checks every minute| D[Web Push reminder] --> A
+  A -. optional .-> E[End-to-end encrypted sync]
+```
+
+**Key decision:** entries and photos stay on the device. The server keeps only what a reminder needs, so writing never depends on trusting a server with the journal. Accounts are off by default; when they're on, sync is end-to-end encrypted and the key lives in the person's own Google Drive and devices.
+
+</details>
+
+[Try it](https://journalcorner.me)
+
+### hapaxy
+
+**Problem:** daily quiz games reward the obvious answer.
+
+**What it does:** ten quick questions a day, plus small communities where people who love the same thing ask each other questions. The rarer your answer, the better the stamp. Anyone can play as a guest and sign in later to keep their stamps.
+
+<details>
+<summary>How it works and key decision</summary>
+
+```mermaid
+flowchart LR
+  A[Player, guest or signed in] --> B[Node server on AWS Amplify] --> C[PostgreSQL]
+  B --> D[Answer matching and scoring]
+```
+
+**Key decision:** answers are matched on the server, and saves wait in line behind a Postgres advisory lock, so limits like ten questions a day hold under load. Letting saves clash and retry failed for 10 of 30 new guests on a busy computer.
+
+</details>
+
+[Try it](https://hapaxy.amplify.app)
+
 ## Technical skills
 
-**In the projects above:** Python · TypeScript · FastAPI · Pydantic · SQLAlchemy · PostgreSQL · MCP · React · Phaser · GitHub Actions
+**In the projects above:** Python · TypeScript · JavaScript · FastAPI · Pydantic · SQLAlchemy · PostgreSQL · MCP · React · Phaser · Node.js · Cloudflare Workers · AWS Amplify · GitHub Actions
 
-**Also:** LangGraph · LiteLLM · embeddings · hybrid retrieval · evaluation · guardrails · pgvector · Redis · Next.js · Tailwind CSS · AWS · Docker · Temporal · Cloudflare Workers
+**Also:** LangGraph · LiteLLM · embeddings · hybrid retrieval · evaluation · guardrails · pgvector · Redis · Next.js · Tailwind CSS · AWS · Docker · Temporal
 
 I'm also building **Galilearn**, an ML study app with a concept map, lessons, quizzes and spaced reviews. It's in development.
