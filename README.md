@@ -28,11 +28,13 @@ I build AI products across models, backend systems and interfaces. Previously a 
 
 <a href="https://journalcorner.me"><img src="assets/cards/journal-corner.webp" width="100%" alt="Three Journal Corner screens: today's question in the pink notebook theme, a month of stars, and the green garden theme. Demo data."></a>
 
-**Journal Corner** · <sub>Live app</sub>
+**Journal Corner** <img src="https://img.shields.io/badge/Live%20app-2f7a57?style=flat-square" alt="Live app" align="absmiddle">
 
 A daily journal for your phone's home screen. One question a day, and every entry lights a star in that month's sky.
 
-[Try it](https://journalcorner.me)
+<p>
+<a href="https://journalcorner.me"><img src="https://img.shields.io/badge/Try%20it-c2185b?style=for-the-badge" alt="Try Journal Corner"></a>
+</p>
 
 <details>
 <summary>How it works</summary>
@@ -57,11 +59,13 @@ flowchart LR
 
 <a href="https://hapaxy.amplify.app"><img src="assets/cards/hapaxy.webp" width="100%" alt="Three hapaxy screens: a question with the answer quokka typed in, the reveal marking it Singular for 150 points, and the stamp moment. Demo data."></a>
 
-**hapaxy** · <sub>Live app</sub>
+**hapaxy** <img src="https://img.shields.io/badge/Live%20app-2f7a57?style=flat-square" alt="Live app" align="absmiddle">
 
 Ten quick questions a day, plus small communities that ask each other questions. The rarer your answer, the better the stamp.
 
-[Try it](https://hapaxy.amplify.app)
+<p>
+<a href="https://hapaxy.amplify.app"><img src="https://img.shields.io/badge/Try%20it-c2185b?style=for-the-badge" alt="Try hapaxy"></a>
+</p>
 
 <details>
 <summary>How it works</summary>
@@ -87,11 +91,13 @@ flowchart LR
 
 <a href="https://github.com/khushi09-oss/inkfield"><img src="assets/cards/inkfield.webp" width="100%" alt="Inkfield turning a document page into checked fields."></a>
 
-**Inkfield** · <sub>Open source · early</sub>
+**Inkfield** <img src="https://img.shields.io/badge/Open%20source%20%C2%B7%20early-2b6cb0?style=flat-square" alt="Open source · early" align="absmiddle">
 
 Schema-driven data extraction for invoices, receipts, forms and reports. Today its API defines, checks and versions schemas.
 
-[Code](https://github.com/khushi09-oss/inkfield) · [Setup](https://github.com/khushi09-oss/inkfield#quick-start) · [Tests](https://github.com/khushi09-oss/inkfield#tests-and-checks) · [Decisions](https://github.com/khushi09-oss/inkfield/tree/main/docs/decisions)
+<p>
+<a href="https://github.com/khushi09-oss/inkfield"><img src="https://img.shields.io/badge/Code-93485d?style=for-the-badge&logo=github&logoColor=white" alt="Inkfield code"></a> <a href="https://github.com/khushi09-oss/inkfield#quick-start"><img src="https://img.shields.io/badge/Setup-93485d?style=for-the-badge" alt="Inkfield setup"></a> <a href="https://github.com/khushi09-oss/inkfield#tests-and-checks"><img src="https://img.shields.io/badge/Tests-93485d?style=for-the-badge" alt="Inkfield tests"></a> <a href="https://github.com/khushi09-oss/inkfield/tree/main/docs/decisions"><img src="https://img.shields.io/badge/Decisions-93485d?style=for-the-badge" alt="Inkfield decisions"></a>
+</p>
 
 <details>
 <summary>How it works</summary>
@@ -116,11 +122,13 @@ flowchart LR
 
 <a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/cards/github-mcp.webp" width="100%" alt="GitHub MCP: repository files read from one pinned commit."></a>
 
-**GitHub MCP** · <sub>Open source</sub>
+**GitHub MCP** <img src="https://img.shields.io/badge/Open%20source-2b6cb0?style=flat-square" alt="Open source" align="absmiddle">
 
 A local, read-only MCP server with fourteen tools for reading a repository, mapping Python imports and drawing diagrams.
 
-[Code](https://github.com/khushi09-oss/github-mcp) · [Setup](https://github.com/khushi09-oss/github-mcp#install-from-this-checkout) · [Tests](https://github.com/khushi09-oss/github-mcp/tree/main/tests)
+<p>
+<a href="https://github.com/khushi09-oss/github-mcp"><img src="https://img.shields.io/badge/Code-93485d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub MCP code"></a> <a href="https://github.com/khushi09-oss/github-mcp#install-from-this-checkout"><img src="https://img.shields.io/badge/Setup-93485d?style=for-the-badge" alt="GitHub MCP setup"></a> <a href="https://github.com/khushi09-oss/github-mcp/tree/main/tests"><img src="https://img.shields.io/badge/Tests-93485d?style=for-the-badge" alt="GitHub MCP tests"></a>
+</p>
 
 <details>
 <summary>How it works</summary>
@@ -146,11 +154,13 @@ flowchart LR
 
 <a href="https://khushi09-oss.github.io/jev-town/"><img src="https://raw.githubusercontent.com/khushi09-oss/jev-town/main/assets/tiny-town.gif" width="100%" alt="Residents going about their day in Tiny Town"></a>
 
-**Tiny Town** · <sub>Public demo</sub>
+**Tiny Town** <img src="https://img.shields.io/badge/Public%20demo-93485d?style=flat-square" alt="Public demo" align="absmiddle">
 
 A pixel village where 30 residents eat, work, sleep, socialise or wander. You can follow one through the day.
 
-[Code](https://github.com/khushi09-oss/jev-town) · [Play it](https://khushi09-oss.github.io/jev-town/) · [Setup](https://github.com/khushi09-oss/jev-town#run-it-locally) · [Tests](https://github.com/khushi09-oss/jev-town#test-it)
+<p>
+<a href="https://github.com/khushi09-oss/jev-town"><img src="https://img.shields.io/badge/Code-93485d?style=for-the-badge&logo=github&logoColor=white" alt="Tiny Town code"></a> <a href="https://khushi09-oss.github.io/jev-town/"><img src="https://img.shields.io/badge/Play%20it-c2185b?style=for-the-badge" alt="Play Tiny Town"></a> <a href="https://github.com/khushi09-oss/jev-town#run-it-locally"><img src="https://img.shields.io/badge/Setup-93485d?style=for-the-badge" alt="Tiny Town setup"></a> <a href="https://github.com/khushi09-oss/jev-town#test-it"><img src="https://img.shields.io/badge/Tests-93485d?style=for-the-badge" alt="Tiny Town tests"></a>
+</p>
 
 <details>
 <summary>How it works</summary>
@@ -173,7 +183,7 @@ flowchart LR
 
 <img src="assets/cards/galilearn.webp" width="100%" alt="GaliLearn's first lesson card: how many minutes a new 7 km ride will take, showing that a line through past trips is a model and the guess a prediction.">
 
-**GaliLearn** · <sub>In development</sub>
+**GaliLearn** <img src="https://img.shields.io/badge/In%20development-a15c07?style=flat-square" alt="In development" align="absmiddle">
 
 An ML study app with a concept map, lessons, quizzes and spaced reviews.
 
