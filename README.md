@@ -24,11 +24,9 @@ I build AI products across models, backend systems and interfaces. Previously a 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td rowspan="2" width="58%" valign="top">
 
-<p align="center">
-<a href="https://journalcorner.me"><img src="assets/cards/journal-corner.webp" width="70%" alt="Three Journal Corner screens: today's question in the pink notebook theme, a month of stars, and the green garden theme. Demo data."></a>
-</p>
+<a href="https://journalcorner.me"><img src="assets/cards/journal-corner.webp" width="100%" alt="Three Journal Corner screens: today's question in the pink notebook theme, a month of stars, and the green garden theme. Demo data."></a>
 
 **Journal Corner** <img src="https://img.shields.io/badge/Live%20app-2f7a57?style=flat-square" alt="Live app" align="absmiddle">
 
@@ -57,45 +55,7 @@ flowchart LR
 </details>
 
 </td>
-<td width="50%" valign="top">
-
-<p align="center">
-<a href="https://hapaxy.amplify.app"><img src="assets/cards/hapaxy.webp" width="70%" alt="Three hapaxy screens: a question with the answer quokka typed in, the reveal marking it Singular for 150 points, and the stamp moment. Demo data."></a>
-</p>
-
-**hapaxy** <img src="https://img.shields.io/badge/Live%20app-2f7a57?style=flat-square" alt="Live app" align="absmiddle">
-
-Ten quick questions a day, plus small communities that ask each other questions. The rarer your answer, the better the stamp.
-
-<p>
-<a href="https://hapaxy.amplify.app"><img src="https://img.shields.io/badge/Try%20it-c2185b?style=for-the-badge" alt="Try hapaxy"></a>
-</p>
-
-<details>
-<summary>How it works</summary>
-
-**Problem:** daily quiz games reward the obvious answer.
-
-Anyone can play as a guest and sign in later to keep their stamps.
-
-```mermaid
-flowchart LR
-  A[Player, guest or signed in] --> B[Node server on AWS Amplify] --> C[PostgreSQL]
-  B --> D[Answer matching and scoring]
-```
-
-**Key decision:** answers are matched on the server, and saves wait in line behind a Postgres advisory lock, so limits like ten questions a day hold under load. Letting saves clash and retry failed for 10 of 30 new guests on a busy computer.
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<p align="center">
-<a href="https://github.com/khushi09-oss/inkfield"><img src="assets/cards/inkfield.webp" width="70%" alt="Inkfield turning a document page into checked fields."></a>
-</p>
+<td width="42%" valign="top">
 
 **Inkfield** <img src="https://img.shields.io/badge/Open%20source%20%C2%B7%20early-2b6cb0?style=flat-square" alt="Open source · early" align="absmiddle">
 
@@ -124,11 +84,9 @@ flowchart LR
 </details>
 
 </td>
-<td width="50%" valign="top">
-
-<p align="center">
-<a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/cards/github-mcp.webp" width="70%" alt="GitHub MCP: repository files read from one pinned commit."></a>
-</p>
+</tr>
+<tr>
+<td width="42%" valign="top">
 
 **GitHub MCP** <img src="https://img.shields.io/badge/Open%20source-2b6cb0?style=flat-square" alt="Open source" align="absmiddle">
 
@@ -158,11 +116,7 @@ flowchart LR
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<p align="center">
-<a href="https://khushi09-oss.github.io/jev-town/"><img src="https://raw.githubusercontent.com/khushi09-oss/jev-town/main/assets/tiny-town.gif" width="70%" alt="Residents going about their day in Tiny Town"></a>
-</p>
+<td width="42%" valign="top">
 
 **Tiny Town** <img src="https://img.shields.io/badge/Public%20demo-93485d?style=flat-square" alt="Public demo" align="absmiddle">
 
@@ -189,11 +143,39 @@ flowchart LR
 </details>
 
 </td>
-<td width="50%" valign="top">
+<td rowspan="2" width="58%" valign="top">
 
-<p align="center">
-<img src="assets/cards/galilearn.webp" width="70%" alt="GaliLearn's first lesson card: how many minutes a new 7 km ride will take, showing that a line through past trips is a model and the guess a prediction.">
+<a href="https://hapaxy.amplify.app"><img src="assets/cards/hapaxy.webp" width="100%" alt="Three hapaxy screens: a question with the answer quokka typed in, the reveal marking it Singular for 150 points, and the stamp moment. Demo data."></a>
+
+**hapaxy** <img src="https://img.shields.io/badge/Live%20app-2f7a57?style=flat-square" alt="Live app" align="absmiddle">
+
+Ten quick questions a day, plus small communities that ask each other questions. The rarer your answer, the better the stamp.
+
+<p>
+<a href="https://hapaxy.amplify.app"><img src="https://img.shields.io/badge/Try%20it-c2185b?style=for-the-badge" alt="Try hapaxy"></a>
 </p>
+
+<details>
+<summary>How it works</summary>
+
+**Problem:** daily quiz games reward the obvious answer.
+
+Anyone can play as a guest and sign in later to keep their stamps.
+
+```mermaid
+flowchart LR
+  A[Player, guest or signed in] --> B[Node server on AWS Amplify] --> C[PostgreSQL]
+  B --> D[Answer matching and scoring]
+```
+
+**Key decision:** answers are matched on the server, and saves wait in line behind a Postgres advisory lock, so limits like ten questions a day hold under load. Letting saves clash and retry failed for 10 of 30 new guests on a busy computer.
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 
 **GaliLearn** <img src="https://img.shields.io/badge/In%20development-a15c07?style=flat-square" alt="In development" align="absmiddle">
 
