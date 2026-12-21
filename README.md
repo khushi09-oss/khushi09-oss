@@ -6,6 +6,13 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=500&size=24&duration=2600&pause=1400&color=EDB4C4&center=true&vCenter=true&width=520&height=44&lines=ML+engineer;I+also+design+and+ship+whole+apps;Two+live+apps%3A+Journal+Corner+and+hapaxy">
+    <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=500&size=24&duration=2600&pause=1400&color=93485D&center=true&vCenter=true&width=520&height=44&lines=ML+engineer;I+also+design+and+ship+whole+apps;Two+live+apps%3A+Journal+Corner+and+hapaxy" alt="ML engineer. I also design and ship whole apps. Two live apps: Journal Corner and hapaxy.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=khushi09-oss&hide_border=true&border_radius=15&background=2c292f&ring=edb4c4&fire=edb4c4&currStreakNum=f0ece4&sideNums=f0ece4&currStreakLabel=edb4c4&sideLabels=f0ece4&dates=beb5bf&stroke=4c454f">
     <img src="https://streak-stats.demolab.com?user=khushi09-oss&hide_border=true&border_radius=15&background=eae6dd&ring=93485d&fire=93485d&currStreakNum=292b2a&sideNums=292b2a&currStreakLabel=93485d&sideLabels=292b2a&dates=65615b&stroke=cec8bd" width="280" alt="GitHub contribution and streak statistics">
   </picture>
@@ -176,6 +183,40 @@ An ML study app with a concept map, lessons, quizzes and spaced reviews.
 
 ## Technical skills
 
-**In the projects above:** Python · TypeScript · JavaScript · FastAPI · Pydantic · SQLAlchemy · PostgreSQL · MCP · React · Phaser · Node.js · Cloudflare Workers · AWS Amplify · GitHub Actions
+**In the projects above**
 
-**Also:** LangGraph · LiteLLM · embeddings · hybrid retrieval · evaluation · guardrails · pgvector · Redis · Next.js · Tailwind CSS · AWS · Docker · Temporal
+<img src="https://img.shields.io/badge/Python-93485d?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-93485d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-93485d?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/FastAPI-93485d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Pydantic-93485d?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic">
+<img src="https://img.shields.io/badge/SQLAlchemy-93485d?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
+<img src="https://img.shields.io/badge/PostgreSQL-93485d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MCP-93485d?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+<img src="https://img.shields.io/badge/React-93485d?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Phaser-93485d?style=flat-square" alt="Phaser">
+<img src="https://img.shields.io/badge/Node.js-93485d?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Cloudflare%20Workers-93485d?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+<img src="https://img.shields.io/badge/AWS%20Amplify-93485d?style=flat-square" alt="AWS Amplify">
+<img src="https://img.shields.io/badge/GitHub%20Actions-93485d?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+
+**Also**
+
+<img src="https://img.shields.io/badge/LangGraph-93485d?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph">
+<img src="https://img.shields.io/badge/LiteLLM-93485d?style=flat-square" alt="LiteLLM">
+<img src="https://img.shields.io/badge/pgvector-93485d?style=flat-square" alt="pgvector">
+<img src="https://img.shields.io/badge/Redis-93485d?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Next.js-93485d?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-93485d?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/AWS-93485d?style=flat-square" alt="AWS">
+<img src="https://img.shields.io/badge/Docker-93485d?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Temporal-93485d?style=flat-square&logo=temporal&logoColor=white" alt="Temporal">
+
+And the ML work around them: embeddings, hybrid retrieval, evaluation and guardrails.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-pink-night.svg">
+    <img src="profile-3d-contrib/profile-pink-day.svg" width="100%" alt="My GitHub contributions drawn as a 3D city of pink blocks, with totals by type and by language.">
+  </picture>
+</p>

@@ -1,0 +1,24 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-pink-day.svg",
+    "backgroundColor": "#eae6dd",
+    "foregroundColor": "#292b2a",
+    "strongColor": "#93485d",
+    "weakColor": "#65615b",
+    "radarColor": "#93485d",
+    "growingAnimation": true,
+    "contribColors": ["#dcd5c8", "#f3c6d3", "#e597ad", "#c4637f", "#93485d"]
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-pink-night.svg",
+    "backgroundColor": "#2c292f",
+    "foregroundColor": "#f0ece4",
+    "strongColor": "#edb4c4",
+    "weakColor": "#beb5bf",
+    "radarColor": "#edb4c4",
+    "growingAnimation": true,
+    "contribColors": ["#3d3841", "#5e3a4a", "#8d4d66", "#c47a93", "#edb4c4"]
+  }
+]
