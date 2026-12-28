@@ -10,24 +10,24 @@ I'm an ML engineer who builds complete products, from models and backend systems
 ## Featured products
 
 <p align="center">
-  <a href="https://journalcorner.me"><img src="assets/profile-redesign/v2/journal-corner.webp" width="840" alt="Journal Corner — live privacy-first journal. One question a day, one more star in your sky. Preview shows three interface screens with demo data. Open the journal."></a>
+  <a href="https://journalcorner.me"><img src="assets/profile-redesign/v2/journal-corner-hd.webp" width="840" alt="Journal Corner — live privacy-first journal. One question a day, one more star in your sky. Preview shows three interface screens with demo data. Open the journal."></a>
 </p>
 
 <p align="center">
-  <a href="https://hapaxy.amplify.app"><img src="assets/profile-redesign/v2/hapaxy.webp" width="840" alt="hapaxy — live social trivia game. Ten questions a day, rare answers, better stamps. Preview shows question, answer and stamp screens with demo data. Play today's questions."></a>
+  <a href="https://hapaxy.amplify.app"><img src="assets/profile-redesign/v2/hapaxy-hd.webp" width="840" alt="hapaxy — live social trivia game. Ten questions a day, rare answers, better stamps. Preview shows question, answer and stamp screens with demo data. Play today's questions."></a>
 </p>
 
-<sub><a href="https://journalcorner.me">Journal Corner — open app</a> · <a href="https://hapaxy.amplify.app">hapaxy — play now</a></sub>
+<sub><a href="https://journalcorner.me">Journal Corner — open app</a> · <a href="https://hapaxy.amplify.app">hapaxy — play now</a><br>Full-size screenshots: <a href="assets/cards/journal-corner.webp">Journal Corner</a> · <a href="assets/cards/hapaxy.webp">hapaxy</a></sub>
 
 ## Engineering & experiments
 
 <p align="center">
-  <a href="https://github.com/khushi09-oss/inkfield"><img src="assets/profile-redesign/v2/inkfield.webp" width="49%" alt="Inkfield — early open-source schema-driven document intelligence. FastAPI and PostgreSQL. Example invoice field extraction with demo data."></a>
-  <a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/profile-redesign/v2/github-mcp.webp" width="49%" alt="GitHub MCP — open-source, source-grounded repository tooling. Python and MCP. Demo repository evidence."></a>
+  <a href="https://github.com/khushi09-oss/inkfield"><img src="assets/profile-redesign/v2/inkfield-hd.webp" width="49%" alt="Inkfield — early open-source schema-driven document intelligence. FastAPI and PostgreSQL. Example invoice field extraction with demo data."></a>
+  <a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/profile-redesign/v2/github-mcp-hd.webp" width="49%" alt="GitHub MCP — open-source, source-grounded repository tooling. Python and MCP. Demo repository evidence."></a>
 </p>
 <p align="center">
-  <a href="https://khushi09-oss.github.io/jev-town/?v=living-simulation-1"><img src="assets/profile-redesign/v2/tiny-town.webp" width="49%" alt="Tiny Town — public demo of recorded agent simulation with Python and Phaser. Cropped screenshot from a staged mobile mock recording."></a>
-  <img src="assets/profile-redesign/v2/galilearn.webp" width="49%" alt="GaliLearn — interactive ML education, in development. A screenshot of a lesson about linear models.">
+  <a href="https://khushi09-oss.github.io/jev-town/?v=living-simulation-1"><img src="assets/profile-redesign/v2/tiny-town-hd.webp" width="49%" alt="Tiny Town — public demo of recorded agent simulation with Python and Phaser. Cropped high-resolution desktop screenshot from a staged mock recording."></a>
+  <img src="assets/profile-redesign/v2/galilearn-hd.webp" width="49%" alt="GaliLearn — interactive ML education, in development. A screenshot of a lesson about linear models.">
 </p>
 
 <sub><a href="https://github.com/khushi09-oss/inkfield">Inkfield source</a> · <a href="https://github.com/khushi09-oss/github-mcp">GitHub MCP source</a> · <a href="https://github.com/khushi09-oss/jev-town">Tiny Town source</a> · GaliLearn (in development)</sub>
