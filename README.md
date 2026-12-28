@@ -1,119 +1,38 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-redesign/hero-dark.svg">
-    <img src="assets/profile-redesign/hero-light.svg" width="840" alt="Khushi Sahni — From models to products. Machine learning engineer and independent product builder.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-redesign/v2/hero-dark.svg">
+    <img src="assets/profile-redesign/v2/hero-light.svg" width="840" alt="Khushi Sahni — I build things that think. Machine learning, software engineering and product design.">
   </picture>
 </p>
 
-I build AI products across models, backend systems and interfaces. Previously a Machine Learning Engineer at **Recollia**, where I led development of an AI tutor for medical exam preparation. I also teach Python to school kids.
+I'm an ML engineer who builds complete products, from models and backend systems to the interfaces people use. Previously at **Recollia**, I led development of an AI tutor for medical exam preparation. I also teach Python to school kids.
 
-## Selected work
+## Featured products
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://journalcorner.me"><img src="assets/profile-redesign/v2/journal-corner.webp" width="840" alt="Journal Corner — live privacy-first journal. One question a day, one more star in your sky. Preview shows three interface screens with demo data. Open the journal."></a>
+</p>
 
-<a href="https://journalcorner.me"><img src="assets/cards/journal-corner.webp" width="100%" alt="Journal Corner: a pink notebook, star calendar and green garden theme, using demo data."></a>
+<p align="center">
+  <a href="https://hapaxy.amplify.app"><img src="assets/profile-redesign/v2/hapaxy.webp" width="840" alt="hapaxy — live social trivia game. Ten questions a day, rare answers, better stamps. Preview shows question, answer and stamp screens with demo data. Play today's questions."></a>
+</p>
 
-### Journal Corner
+<sub><a href="https://journalcorner.me">Journal Corner — open app</a> · <a href="https://hapaxy.amplify.app">hapaxy — play now</a></sub>
 
-**Live app · Privacy-first journaling**
+## Engineering & experiments
 
-A journal for your phone's home screen. One question each day, one more star in your month's sky.
+<p align="center">
+  <a href="https://github.com/khushi09-oss/inkfield"><img src="assets/profile-redesign/v2/inkfield.webp" width="49%" alt="Inkfield — early open-source schema-driven document intelligence. FastAPI and PostgreSQL. Example invoice field extraction with demo data."></a>
+  <a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/profile-redesign/v2/github-mcp.webp" width="49%" alt="GitHub MCP — open-source, source-grounded repository tooling. Python and MCP. Demo repository evidence."></a>
+</p>
+<p align="center">
+  <a href="https://khushi09-oss.github.io/jev-town/?v=living-simulation-1"><img src="assets/profile-redesign/v2/tiny-town.webp" width="49%" alt="Tiny Town — public demo of recorded agent simulation with Python and Phaser. Cropped screenshot from a staged mobile mock recording."></a>
+  <img src="assets/profile-redesign/v2/galilearn.webp" width="49%" alt="GaliLearn — interactive ML education, in development. A screenshot of a lesson about linear models.">
+</p>
 
-<sub>PWA · Cloudflare Workers · D1 · Encrypted sync</sub>
-
-[Open app ↗](https://journalcorner.me)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://hapaxy.amplify.app"><img src="assets/cards/hapaxy.webp" width="100%" alt="hapaxy: a daily question, a rare-answer reveal and a collectible stamp, using demo data."></a>
-
-### hapaxy
-
-**Live app · Social trivia**
-
-Ten questions a day, collectible stamps and small communities. Uncommon answers earn better rewards.
-
-<sub>Node.js · PostgreSQL · AWS Amplify</sub>
-
-[Play hapaxy ↗](https://hapaxy.amplify.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/khushi09-oss/inkfield"><img src="assets/cards/inkfield.webp" width="100%" alt="Inkfield demo: an example invoice alongside the extracted fields."></a>
-
-### Inkfield
-
-**Open source · Early development**
-
-A schema-first document intelligence platform. Define what to extract, review fields from digital PDFs and export structured data.
-
-<sub>Python · FastAPI · PostgreSQL · React</sub>
-
-[Source ↗](https://github.com/khushi09-oss/inkfield) · [Architecture](https://github.com/khushi09-oss/inkfield/blob/main/docs/architecture/overview.md) · [Setup](https://github.com/khushi09-oss/inkfield#quick-start)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/khushi09-oss/github-mcp"><img src="assets/cards/github-mcp.webp" width="100%" alt="GitHub MCP example: a source-grounded response from a made-up repository."></a>
-
-### GitHub MCP
-
-**Open source · Developer tooling**
-
-A local, read-only MCP server that helps assistants explore repositories using commit-pinned source evidence.
-
-<sub>Python · MCP · Static analysis</sub>
-
-[Source ↗](https://github.com/khushi09-oss/github-mcp) · [Client setup](https://github.com/khushi09-oss/github-mcp#connect-an-mcp-client) · [Evaluation](https://github.com/khushi09-oss/github-mcp/blob/main/docs/RELEASE.md)
-
-</td>
-</tr>
-</table>
-
-## Experiments & explorations
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://khushi09-oss.github.io/jev-town/?v=living-simulation-1"><img src="https://raw.githubusercontent.com/khushi09-oss/jev-town/main/frontend/browser-tests/visitors.spec.ts-snapshots/welcome-desktop-win32.png" width="100%" alt="Tiny Town screenshot showing the pixel village and welcome controls, from a staged mock recording."></a>
-
-### Tiny Town
-
-**Public demo · Agent simulation**
-
-A tiny pixel village where 30 neighbors go about their days. Follow their personalities and choices through a recorded simulation.
-
-<sub>Python · Phaser · Agent decisions</sub>
-
-[Explore the town ↗](https://khushi09-oss.github.io/jev-town/?v=living-simulation-1) · [Source](https://github.com/khushi09-oss/jev-town)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="assets/cards/galilearn.webp" width="100%" alt="GaliLearn lesson preview explaining a linear model with an interactive prediction exercise.">
-
-### GaliLearn
-
-**In development · ML education**
-
-An interactive machine learning study app with a concept map, lessons, quizzes and spaced reviews.
-
-<sub>Learning design · Machine learning</sub>
-
-</td>
-</tr>
-</table>
+<sub><a href="https://github.com/khushi09-oss/inkfield">Inkfield source</a> · <a href="https://github.com/khushi09-oss/github-mcp">GitHub MCP source</a> · <a href="https://github.com/khushi09-oss/jev-town">Tiny Town source</a> · GaliLearn (in development)</sub>
 
 ## Under the hood
-
-Engineering decisions, implementation constraints and the trade-offs behind these projects.
 
 <details>
 <summary><b>Journal Corner — keeping a personal journal private</b></summary>
@@ -190,14 +109,15 @@ Guest play is supported, with optional sign-in to keep stamps.
 
 ## How I build
 
-| Area | Tools & practices |
-| :--- | :--- |
-| **Intelligence** | Embeddings, hybrid retrieval, evaluation, guardrails, LangGraph, LiteLLM, pgvector |
-| **Infrastructure** | Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, Redis, Temporal, Docker |
-| **Interfaces** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Phaser, Node.js |
-| **Delivery & tooling** | MCP, GitHub Actions, Cloudflare Workers, AWS Amplify, AWS |
+**Intelligence** — embeddings, hybrid retrieval, evaluation, guardrails, LangGraph, LiteLLM, pgvector
 
-## Contributions
+**Infrastructure** — Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, Redis, Temporal, Docker
+
+**Interfaces** — TypeScript, JavaScript, React, Next.js, Tailwind CSS, Phaser, Node.js
+
+**Delivery & tooling** — MCP, GitHub Actions, Cloudflare Workers, AWS Amplify, AWS
+
+## Contribution activity
 
 <p align="center">
   <picture>
